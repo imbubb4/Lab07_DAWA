@@ -1,0 +1,23 @@
+<%- include('layout', { body: `
+<h5>Mi cuenta</h5>
+<div class="card">
+  <div class="card-content">
+    <div class="row">
+      <div class="col s12 m4 center">
+        <img id="profileImg" src="https://i.pravatar.cc/150?img=65" alt="avatar" class="circle responsive-img" style="width:150px;height:150px"/>
+      </div>
+      <div class="col s12 m8">
+        <h5 id="profileName">Nombre</h5>
+        <p id="profileEmail">email@example.com</p>
+        <p><strong>Roles:</strong> <span id="profileRoles">-</span></p>
+        <p><strong>Teléfono:</strong> <span id="profilePhone">-</span></p>
+        <p><strong>Dirección:</strong> <span id="profileAddress">-</span></p>
+        <p><strong>Nacimiento:</strong> <span id="profileBirth">-</span> <strong>Edad:</strong> <span id="profileAge">-</span></p>
+      </div>
+    </div>
+      </div>
+      <div style="margin-top:12px">
+        <a href="/dashboard" class="btn">Volver al dashboard</a>
+      </div>
+</div>
+` }) %>

@@ -1,0 +1,26 @@
+<%- include('layout', { body: `
+<section class="section">
+  <div class="card-panel white">
+    <div class="row valign-wrapper">
+      <div class="col s12 m9">
+        <h4 id="heroTitle">Panel Admin</h4>
+        <p id="heroSubtitle" class="grey-text">Gestiona usuarios y roles</p>
+      </div>
+      <div class="col s12 m3 right-align">
+        <div id="heroRoles"></div>
+      </div>
+    </div>
+    <div id="dashboardActions" style="margin-top:12px">
+      <!-- acciones admin -->
+    </div>
+  </div>
+</section>
+
+<section>
+  <h5>Usuarios</h5>
+  <table class="striped">
+    <thead><tr><th>Nombre</th><th>Email</th><th>Roles</th><th>Creado</th></tr></thead>
+    <tbody id="usersTbody"></tbody>
+  </table>
+</section>
+` }) %>

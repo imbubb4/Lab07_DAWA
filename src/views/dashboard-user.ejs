@@ -1,0 +1,42 @@
+<%- include('layout', { body: `
+<section class="section">
+	<div class="card-panel white">
+		<div class="row valign-wrapper">
+			<div class="col s12 m9">
+				<h4 id="heroTitle">Bienvenido</h4>
+				<p id="heroSubtitle" class="grey-text">Tu espacio personal</p>
+			</div>
+			<div class="col s12 m3 right-align">
+				<div id="heroRoles"></div>
+			</div>
+		</div>
+		<div id="dashboardActions" style="margin-top:12px">
+			<!-- acciones específicas para el usuario (rellenadas por cliente) -->
+		</div>
+	</div>
+</section>
+
+<section>
+	<h5>Mis accesos</h5>
+	<div class="row">
+		<div class="col s12 m6">
+			<div class="card">
+				<div class="card-content">
+					<span class="card-title">Perfil</span>
+					<p>Accede a tu perfil para ver y editar tus datos.</p>
+					<a href="/profile" class="btn">Ver perfil</a>
+				</div>
+			</div>
+		</div>
+		<div class="col s12 m6">
+			<div class="card">
+				<div class="card-content">
+					<span class="card-title">Informes</span>
+					<p>Accede a informes rápidos (demo).</p>
+					<a href="/informes" class="btn grey">Ir a informes</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+` }) %>

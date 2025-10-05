@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head><%- include('partials/head') %></head>
+  <body class="container" style="padding-top:32px">
+    <nav class="z-depth-0">
+      <div class="nav-wrapper">
+        <a href="/" class="brand-logo" style="margin-left:12px">Lab JWT</a>
+        <ul id="nav-mobile" class="right">
+          <li><a href="/dashboard">Dashboard</a></li>
+          <li id="adminNav" style="display:none"><a href="/admin">Admin</a></li>
+          <li><a href="/profile">Perfil</a></li>
+          <li><a href="/informes">Informes</a></li>
+          <li><a href="#" id="logoutBtn">Salir</a></li>
+        </ul>
+      </div>
+    </nav>
+    <main style="margin-top:24px"><%- body %></main>
+  </body>
+</html>
